@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Figma – HTML Scaffold</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="#">Brand</a>
+        <nav class="nav">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Your Figma Design — HTML Scaffold</h1>
+            <p class="lead">This is a starting point. Replace text, colors, and assets to match the Figma file you provide.</p>
+            <p><a class="btn" href="#">Get Started</a></p>
+          </div>
+          <div class="hero-visual">
+            <div class="card">
+              <h3>Example Card</h3>
+              <p>Use images or SVGs exported from Figma here.</p>
+              <a class="btn small" href="#">Action</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features container">
+        <div class="feature">
+          <h4>Feature One</h4>
+          <p>Short description matching the Figma layout.</p>
+        </div>
+        <div class="feature">
+          <h4>Feature Two</h4>
+          <p>Short description matching the Figma layout.</p>
+        </div>
+        <div class="feature">
+          <h4>Feature Three</h4>
+          <p>Short description matching the Figma layout.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Brand. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
